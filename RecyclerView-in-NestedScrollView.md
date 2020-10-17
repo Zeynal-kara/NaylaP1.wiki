@@ -4,4 +4,5 @@
 
 [[https://github.com/Zeynal-kara/Drive/blob/main/project/naylap1/01.gif|Screen]]
 
-[[https://github.com/Zeynal-kara/Drive/blob/main/project/naylap1/fragment_profile.xml|Code]]
+[Layout Code](https://github.com/Zeynal-kara/Drive/blob/main/project/naylap1/fragment_profile.xml)
+
